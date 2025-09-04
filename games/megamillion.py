@@ -29,7 +29,7 @@ class MegaMillionGame:
 
     def draw_numbers(self):
         winning_numbers = random.sample(range(1, 71), 5)
-        megaball = random.randint(1, 25)
+        megaball = random.randint(1, 24)
         return winning_numbers, megaball
 
     def check_prize(self, user_numbers, user_megaball, winning_numbers, winning_megaball):
